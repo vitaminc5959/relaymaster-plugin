@@ -1,0 +1,7 @@
+{
+  "name": "relaymaster",
+  "version": "0.1.0",
+  "description": "Design relay control circuits: draw relay ladder diagrams and build and test circuits in the SimuRelay app.",
+  "author": { "name": "RELAYmaster" },
+  "keywords": ["relay", "ladder", "simurelay", "control circuit"]
+}
